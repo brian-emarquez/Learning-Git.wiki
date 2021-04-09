@@ -1,4 +1,12 @@
-https://es.wikipedia.org/wiki/Git#/media/Archivo:Git-logo.svg
+* **[Inicio](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki)**
+* **[Documentación](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Documentaci%C3%B3n-de-Soporte-y-Uso)**
+* **[Evaluación técnica](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)**
+* **[Licenciar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
 
-Características
-El diseño de Git se basó en BitKeeper y en Monotone. 5​6​ Originalmente fue diseñado como un motor de sistema de control de versiones de bajo nivel sobre el cual otros podrían codificar interfaces frontales, tales como Cogito o StGIT.7​ Desde ese entonces hasta ahora el núcleo del proyecto Git se ha vuelto un sistema de control de versiones completo, utilizable en forma directa.8​
+Otros recursos de interés:
+* [Cómo evaluar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-evaluar-la-calidad-del-c%C3%B3digo)
+* [Métricas de evaluación](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/M%C3%A9tricas-de-evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)
+* [Plantilla README.md](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)
+* [Sobre Código para el Desarrollo](http://code.iadb.org/about)
+
+
