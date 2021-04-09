@@ -2,7 +2,7 @@
 
 * **[Inicio](https://github.com/BrianMarquez3/Learning-Git/wiki)**
 * **[Caracteristicas](https://github.com/BrianMarquez3/Learning-Git/wiki/Caracteristicas)**
-* **[Ordenas Basicas](https://github.com/BrianMarquez3/Learning-Git/wiki/Ordenas-Basicas)**
+* **[Flujo de trabajo](https://github.com/BrianMarquez3/Learning-Git/wiki/Flujo-de-trabajo)**
 * **[Licenciar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
 
 Otros recursos de interés:
