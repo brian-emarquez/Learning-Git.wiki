@@ -2,7 +2,7 @@
 
 * **[Inicio](https://github.com/BrianMarquez3/Learning-Git/wiki)**
 * **[Caracteristicas](https://github.com/BrianMarquez3/Learning-Git/wiki/Caracteristicas)**
-* **[Ordenas Basicas](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)**
+* **[Ordenas Basicas](https://github.com/BrianMarquez3/Learning-Git/wiki/Ordenas-Basicas)**
 * **[Licenciar](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/C%C3%B3mo-licenciar)**
 
 Otros recursos de interés:
