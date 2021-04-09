@@ -1,3 +1,5 @@
+![GIT](https://www.innerzaurus.com/wp-content/uploads/2020/08/Logo-de-Git.png)
+
 * **[Inicio](https://github.com/BrianMarquez3/Learning-Git/wiki)**
 * **[Caracteristicas](https://github.com/BrianMarquez3/Learning-Git/wiki/Caracteristicas)**
 * **[Evaluación técnica](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)**
