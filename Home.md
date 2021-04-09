@@ -8,7 +8,7 @@ El mantenimiento del software Git está actualmente (2009) supervisado por Junio
 
 * **[Características](https://github.com/BrianMarquez3/Learning-Git/wiki/Caracteristicas)**
 * **[Órdenes básicas](https://github.com/BrianMarquez3/Learning-Git/wiki/Ordenas-Basicas)**
-* **[Flujo de trabajo](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Licenciar-una-herramienta-digital)**
+* **[Flujo de trabajo]https://github.com/BrianMarquez3/Learning-Git/wiki/Flujo-de-trabajo)**
 * **[Software que los usa como base](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Licenciar-una-herramienta-digital)**
 
 ## Recursos
