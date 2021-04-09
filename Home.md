@@ -6,7 +6,7 @@ Al principio, Git se pensó como un motor de bajo nivel sobre el cual otros pudi
 
 El mantenimiento del software Git está actualmente (2009) supervisado por Junio Hamano, quien recibe contribuciones al código de alrededor de 280 programadores. En cuanto a derechos de autor Git es un software libre distribuible bajo los términos de la versión 2 de la Licencia Pública General de GNU.
 
-* **[Características](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Documentaci%C3%B3n-de-Soporte-y-Uso)**
+* **[Características](https://github.com/BrianMarquez3/Learning-Git/wiki/Caracteristicas)**
 * **[Órdenes básicas](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Evaluaci%C3%B3n-de-calidad-de-c%C3%B3digo)**
 * **[Flujo de trabajo](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Licenciar-una-herramienta-digital)**
 * **[Software que los usa como base](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Licenciar-una-herramienta-digital)**
