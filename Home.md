@@ -11,6 +11,3 @@ El mantenimiento del software Git está actualmente (2009) supervisado por Junio
 * **[Flujo de trabajo](https://github.com/BrianMarquez3/Learning-Git/wiki/Flujo-de-trabajo)**
 * **[Software que los usa como base](https://github.com/EL-BID/Codigo-para-el-desarrollo/wiki/Licenciar-una-herramienta-digital)**
 
-## Recursos
-* [Sobre código para el Desarrollo](http://code.iadb.org/about)
-* [Plantilla para documentar (README.MD)](https://github.com/EL-BID/Codigo-para-el-desarrollo/blob/master/README.md)
